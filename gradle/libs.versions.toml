@@ -8,8 +8,9 @@ kotlin = "2.5.0"
 androidGradle = "9.5.3"
 
 android-compileSdk = "37"
+android-compileSdkMinor = "1"
 android-targetSdk = "37"
-android-minSdk = "23"
+android-minSdk = "24"
 
 coil = "3.6.3"
 ktor = "3.6.2"

@@ -28,7 +28,11 @@ plugins {
 kotlin {
     androidLibrary {
         namespace = "net.engawapg.app.zoomable.sample.shared"
-        compileSdk = libs.versions.android.compileSdk.get().toInt()
+        compileSdk {
+            version = release(libs.versions.android.compileSdk.get().toInt()) {
+                minorApiLevel = libs.versions.android.compileSdkMinor.get().toInt()
+            }
+        }
 
         compilerOptions {
             jvmTarget.set(JvmTarget.JVM_11)
