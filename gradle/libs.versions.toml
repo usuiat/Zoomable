@@ -14,7 +14,7 @@ android-minSdk = "23"
 coil = "3.6.3"
 ktor = "3.6.2"
 
-ktlint = "14.2.0"
+ktlint = "15.0.0"
 dokka = "2.3.0"
 
 [plugins]
