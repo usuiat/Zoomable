@@ -16,7 +16,7 @@ coil = "3.7.0"
 ktor = "3.6.2"
 
 ktlint = "15.0.0"
-dokka = "2.3.0"
+dokka = "2.3.1"
 
 [plugins]
 jetbrains-compose = { id = "org.jetbrains.compose", version.ref = "jetbrains-compose" }
