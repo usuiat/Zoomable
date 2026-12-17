@@ -13,7 +13,7 @@ android-targetSdk = "37"
 android-minSdk = "24"
 
 coil = "3.7.0"
-ktor = "3.6.2"
+ktor = "3.6.3"
 
 ktlint = "15.0.1"
 dokka = "2.3.1"
