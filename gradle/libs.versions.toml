@@ -44,7 +44,7 @@ compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest", ve
 compose-material-icons = { module = "org.jetbrains.compose.material:material-icons-core", version.ref = "material-icons" }
 
 androidx-annotation = "androidx.annotation:annotation:1.11.0"
-androidx-activity = "androidx.activity:activity-compose:1.13.0"
+androidx-activity = "androidx.activity:activity-compose:1.13.1"
 androidx-core = "androidx.core:core:1.19.1"
 
 coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coil" }
